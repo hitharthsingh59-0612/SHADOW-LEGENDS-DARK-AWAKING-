@@ -1,0 +1,6 @@
+{
+  "name": "Shadow Legends: Dark Awakening",
+  "description": "A fast-paced 2D dark fantasy stickman side-scrolling action RPG with skill-based combat, multi-phase bosses, hero progression, and mobile-first touch controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
